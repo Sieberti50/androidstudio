@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#B0BEC5"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Co biegnie, ale nigdzie nie chodzi, ma usta, ale nigdzie nie mówi, ma głowę, ale nigdzie nie płacze, ma tóżko, ale nigdzie nie śpi?"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:background="#AB47BC"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonRzeka"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="#D1008D"
+            android:text="Rzeka"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/buttonNiedzwiedz"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="#00BCD4"
+            android:text="Niedźwiedź"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonPies"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="#FFFF33"
+            android:text="Pies"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/buttonJezioro"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="#FF33FF"
+            android:text="Jezioro"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+</LinearLayout>
